@@ -1,0 +1,3 @@
+This is an example file created using fs module in nodejs
+Hi I am Dhruv
+Hi I am Dhruv
